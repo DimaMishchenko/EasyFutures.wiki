@@ -1,4 +1,3 @@
-# Promises
 The Promises are used to write functions that returns the Futures.
 The Promise contains the Future instance and can complete it.
 ``` swift
