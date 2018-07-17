@@ -1,4 +1,3 @@
-# Quick Start
 This is a quick example of an **EasyFutures**. If you don't know what is Futures & Promises go to the [Futures page](https://github.com/DimaMishchenko/EasyFutures/wiki/Futures) and start from beginning.
 
 Traditional way to write asynchronous code:
