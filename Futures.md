@@ -1,4 +1,3 @@
-# Futures
 You can read Futures & Promises theory on Wikipedia [https://en.wikipedia.org/wiki/Futures_and_promises](https://en.wikipedia.org/wiki/Futures_and_promises).
 
 # Let's start
