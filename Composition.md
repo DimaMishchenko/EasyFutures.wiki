@@ -1,4 +1,3 @@
-# Composition
 ## Supported combining functions:
 ### map:
 Returns the new Future with the result you return to closure or with error if the first Future contains error.
