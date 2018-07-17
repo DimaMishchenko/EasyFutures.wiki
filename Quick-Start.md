@@ -1,5 +1,5 @@
 # Quick Start
-This is a quick example of an EasyFutures. If you don't know what is Futures & Promises go to the [Futures page](https://github.com/DimaMishchenko/EasyFutures/wiki/Futures) and start from beginning.
+This is a quick example of an **EasyFutures**. If you don't know what is Futures & Promises go to the [Futures page](https://github.com/DimaMishchenko/EasyFutures/wiki/Futures) and start from beginning.
 
 Traditional way to write asynchronous code:
 ```swift
@@ -24,7 +24,7 @@ loadChatRoom { chat, error in
     }
 }
 ```
-Same logic but with EasyFutures:
+Same logic but with **EasyFutures**:
 ``` swift
 func loadChatRoom() -> Future<Chat> {
     
@@ -80,4 +80,4 @@ loadChatRoom().flatMap({ chat -> Future<User> in
     // handle error
 }
 ```
-The EasyFutures also supports functional composition so you can use map(_ :), flatMap(_ :), filter(_ :), recover(_ :), zip(_ :), andThen(_ :) functions. To see more go to [Composition page](https://github.com/DimaMishchenko/EasyFutures/wiki/Composition).
+The **EasyFutures** also supports functional composition so you can use map(_ :), flatMap(_ :), filter(_ :), recover(_ :), zip(_ :), andThen(_ :) functions. To see more go to [Composition page](https://github.com/DimaMishchenko/EasyFutures/wiki/Composition).
